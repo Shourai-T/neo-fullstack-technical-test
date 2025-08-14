@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "puppeteer": "^24.16.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.2.1",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "name": "neotest",
+  "description": "**Author:** Nguyễn Anh Tuấn  \r **Role:** Full-Stack Developer (candidate)  \r **Date:** 2025-08-14 (+07:00)",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
